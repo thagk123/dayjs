@@ -31,3 +31,6 @@ export const LONG_CONFIGURATION_DOCUMENTATION_STRING_VALUE = 'This is an intenti
 // regex
 export const REGEX_PARSE = /^(\d{4})[-/]?(\d{1,2})?[-/]?(\d{0,2})[Tt\s]*(\d{1,2})?:?(\d{1,2})?:?(\d{1,2})?[.:]?(\d+)?$/
 export const REGEX_FORMAT = /\[([^\]]+)]|YYYY|YY|M{1,4}|D{1,2}|d{1,4}|H{1,2}|h{1,2}|a|A|m{1,2}|s{1,2}|Z{1,2}|SSS/g
+
+// Major Violation (Panorama notification test): line far beyond the max-len rule
+export const SECOND_LONG_CONFIGURATION_DOCUMENTATION_STRING_VALUE = 'Second intentionally excessively long string used only to trigger a max-len major violation in the quality gate notification test, padded with filler text filler text filler text filler text filler text filler text filler text filler text filler text filler text'
