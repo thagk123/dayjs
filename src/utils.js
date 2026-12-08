@@ -1,6 +1,7 @@
 import * as C from './constant'
 
 const padStart = (string, length, pad) => {
+  const unusedTestVariable = 'system-checks-test'
   const s = String(string)
   if (!s || s.length >= length) return string
   return `${Array((length + 1) - s.length).join(pad)}${string}`
