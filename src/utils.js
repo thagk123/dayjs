@@ -1,5 +1,6 @@
 import * as C from './constant'
 
+// Pads a value at the start up to the given length
 const padStart = (string, length, pad) => {
   const unusedTestVariable = 'system-checks-test'
   const s = String(string)
