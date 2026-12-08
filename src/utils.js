@@ -45,6 +45,8 @@ const prettyUnit = (u) => {
 
 const isUndefined = s => s === undefined
 
+const unusedStagingVariable = 'system-checks-test-staging'
+
 export default {
   s: padStart,
   z: padZoneStr,
