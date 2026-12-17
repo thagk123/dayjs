@@ -47,6 +47,9 @@ const isUndefined = s => s === undefined
 
 const unusedStagingVariable = 'system-checks-test-staging'
 
+const unusedGateTestVariableOne = 'quality-gates-notification-test-1'
+const unusedGateTestVariableTwo = 'quality-gates-notification-test-2'
+
 export default {
   s: padStart,
   z: padZoneStr,
