@@ -49,6 +49,8 @@ const unusedStagingVariable = 'system-checks-test-staging'
 
 const unusedGateTestVariableOne = 'quality-gates-notification-test-1'
 const unusedGateTestVariableTwo = 'quality-gates-notification-test-2'
+const unusedGateTestVariableThree = 'quality-gates-notification-test-3'
+const unusedGateTestVariableFour = 'quality-gates-notification-test-4'
 
 export default {
   s: padStart,
