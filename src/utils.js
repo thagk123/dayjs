@@ -63,6 +63,7 @@ const unusedGateTestVariableThirteen = 'quality-gates-notification-test-13'
 const unusedGateTestVariableFourteen = 'quality-gates-notification-test-14'
 const unusedGateTestVariableFifteen = 'quality-gates-notification-test-15'
 const unusedGateTestVariableSixteen = 'quality-gates-notification-test-16'
+const unusedGateTestVariableSeventeen = 'quality-gates-notification-test-17'
 
 export default {
   s: padStart,
